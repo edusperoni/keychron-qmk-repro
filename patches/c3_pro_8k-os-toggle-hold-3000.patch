@@ -1,0 +1,12 @@
+diff --git a/keyboards/keychron/c3_pro_8k/config.h b/keyboards/keychron/c3_pro_8k/config.h
+index 35b1d09eb5..4c4579032c 100644
+--- a/keyboards/keychron/c3_pro_8k/config.h
++++ b/keyboards/keychron/c3_pro_8k/config.h
+@@ -36,6 +36,7 @@
+ /*  OS Toggle */
+ #define KEYCOMBO_OS_TOGGLE_ENABLE
+ #define KEYCOMBO_OS_TOGGLE_INDICATION_ENABLE
++#define KEYCOMBO_OS_TOGGLE_HOLD_TIME 3000
+ #define MAC_BASE_LAYER 0
+ #define WIN_BASE_LAYER 2
+ 

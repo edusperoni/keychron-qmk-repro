@@ -1,0 +1,13 @@
+diff --git a/lib/python/qmk/cli/generate/version_h.py b/lib/python/qmk/cli/generate/version_h.py
+index fd87df3617..0dda8c86c0 100644
+--- a/lib/python/qmk/cli/generate/version_h.py
++++ b/lib/python/qmk/cli/generate/version_h.py
+@@ -26,7 +26,7 @@ def generate_version_h(cli):
+     if cli.args.skip_all:
+         current_time = "1970-01-01-00:00:00"
+     else:
+-        current_time = strftime(TIME_FMT)
++        current_time = __import__("os").environ.get("QMK_BUILDDATE_OVERRIDE") or strftime(TIME_FMT)
+ 
+     if cli.args.skip_git:
+         git_dirty = False

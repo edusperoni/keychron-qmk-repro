@@ -1,0 +1,53 @@
+[
+  {
+    "id": "c3_pro_8k-ansi-1.1.1",
+    "official_file": "c3_pro_8k_ansi_v1.1.1_2512111123.bin",
+    "size": 62372,
+    "sha256": "ddf86e1ed1b8fbbe900c3f43af45e0d09f88ed424506972431314b97a06a3fa2",
+    "keyboard": "keychron/c3_pro_8k/ansi",
+    "keymap": "keychron",
+    "commit": "fb79f8fb0355220525e4cabf5d0a41648dbc8281",
+    "toolchain": "13.2.rel1",
+    "builddate": "2025-12-11-11:23:11",
+    "device_version": "1.1.1",
+    "patches": ["c3_pro_8k-os-toggle-hold-3000.patch"]
+  },
+  {
+    "id": "c3_pro_8k-iso-1.1.1",
+    "official_file": "c3_pro_8k_iso_v1.1.1_2512111129.bin",
+    "size": 62372,
+    "sha256": "93aac5610f873f233e991edec4bf419c37c24a122fb782fce7956bf90578a1e3",
+    "keyboard": "keychron/c3_pro_8k/iso",
+    "keymap": "keychron",
+    "commit": "fb79f8fb0355220525e4cabf5d0a41648dbc8281",
+    "toolchain": "13.2.rel1",
+    "builddate": "2025-12-11-11:28:56",
+    "device_version": "1.1.1",
+    "patches": ["c3_pro_8k-os-toggle-hold-3000.patch"]
+  },
+  {
+    "id": "c3_pro_8k-jis-1.0.1",
+    "official_file": "jis 1.0.1 (no filename published)",
+    "size": 62424,
+    "sha256": "08d326f1610e79f976ab0ef033ca3b45935edbc038af0829df4fdb9e7f01b833",
+    "keyboard": "keychron/c3_pro_8k/jis",
+    "keymap": "keychron",
+    "commit": "fb79f8fb0355220525e4cabf5d0a41648dbc8281",
+    "toolchain": "13.3.rel1",
+    "builddate": "2025-12-02-15:31:12",
+    "device_version": "1.0.1",
+    "patches": ["c3_pro_8k-os-toggle-hold-3000.patch"]
+  },
+  {
+    "id": "c3_pro_8k-abnt2-1.0.0",
+    "official_file": "c3_pro_8k_br_v1.0.0_2605261511.bin",
+    "size": 62396,
+    "sha256": "dc2a22c6f133a9e0ac213dd90728e58584c530d38e0a5f857d1800ff88401ac2",
+    "keyboard": "keychron/c3_pro_8k/abnt2",
+    "keymap": "keychron",
+    "commit": "92a83b62532195175bc5e3b33a0aa6832ed831bf",
+    "toolchain": "13.2.rel1",
+    "builddate": "2026-05-26-15:11:50",
+    "patches": ["c3_pro_8k-abnt2.patch"]
+  }
+]
